@@ -1,0 +1,38 @@
+.command {
+    background: #edf2fa;
+    min-height: 40px;
+    border-radius: 24px;
+    margin: 15px 16px 8px 16px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* font-size */
+
+.font-button {
+    font-size: 14px;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    background: transparent;
+    color: black;
+
+    &:hover {
+        background-color: transparent !important;
+    }
+}
+
+.font-input {
+    width: 50px;
+    height: 29px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    text-align: center;
+}
+
+.excel-date-picker {
+    height: 40px !important;
+    
+    margin-left: 10px;
+}

@@ -1,0 +1,26 @@
+.excel-container {
+    margin: 0;
+    padding: 0 0 10px 0;
+    height: calc(100vh - 105px);
+}
+
+.excel-table-container {
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: auto;
+    margin-inline: -50px;
+    padding-inline: 50px;
+    flex: 1 1 auto;
+    &::-webkit-scrollbar {
+        width: 6px; /* ширина scrollbar */
+        height: 6px;
+    }
+    &::-webkit-scrollbar-track {
+        background: transparent; /* цвет дорожки */
+    }
+    &::-webkit-scrollbar-thumb {
+        background-color: #c1c1c1; /* цвет плашки */
+        border-radius: 30px; /* закругления плашки */
+        /* border: 3px solid orange; padding вокруг плашки */
+    }
+}

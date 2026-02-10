@@ -1,0 +1,13 @@
+@media print {
+    table {
+        font-size: 10px;
+    }
+}
+
+@page {
+    size: landscape;
+}
+
+/* table {
+    font-size: 10px !important;
+} */

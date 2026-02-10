@@ -1,0 +1,8 @@
+.table {
+    margin-bottom: 20px;
+    table-layout: fixed;
+    th, td {
+        text-align: center !important;
+        vertical-align: middle;
+    }
+}

@@ -1,0 +1,7 @@
+.container {
+    position: fixed;
+    right: 37px;
+    width: 5px;
+    background: white;
+    z-index: 21;
+}

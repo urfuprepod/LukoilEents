@@ -1,0 +1,7 @@
+.separator {
+    max-width: 2px;
+    width: 2px;
+    padding: 0;
+    margin-block: 2px;
+    border-left: 2px solid black;
+}

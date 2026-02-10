@@ -1,0 +1,9 @@
+.event-table__th {
+    text-align: center !important;
+    background: white !important;
+    font-weight: 400 !important;
+
+    &::before {
+        display: none !important;
+    }
+}

@@ -1,0 +1,33 @@
+.popover-list {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    min-width: 200px;
+}
+
+.popover-li {
+    list-style-type: none;
+}
+
+.popover-point {
+    width: 100%;
+    padding-inline: 5px;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+    background-color: #fefbf4;
+    height: 35px;
+    text-align: center;
+    border-radius: 8px;
+
+    &.active {
+        font-weight: 500;
+        background-color: azure;
+    }
+
+    &:hover:not(:disabled) {
+        background-color: #fdf5e6
+    }
+}

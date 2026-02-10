@@ -1,0 +1,7 @@
+.archive-row {
+    cursor: pointer;
+    &:hover td {
+        background: #C8CEDA !important;
+
+    }
+}
